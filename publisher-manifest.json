@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "062f04a676f9d3c3ca718f54",
+  "owner": "kcmgexnmk",
+  "repo": "page-90ef901c2fd5c984989bcc29",
+  "title": "Flyall",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "90ef901c2fd5c984989bcc29",
+      "a": "Flyall",
+      "b": "2027官方最新地址导航",
+      "entity": "Flyall",
+      "brand": "Flyall",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "eac843fd7f05056e97d782d56719a41f25a3f495fd02e1bd7c2a7d16cc5feaa7",
+      "content": {
+        "primary_entity": "Flyall",
+        "keyword1": "Flyall",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，Flyall 提供每月 100GB 到 1000GB 的流量方案，支持 3 至 20 台设备同时在线，覆盖基础流媒体到 VIP 专属高带宽节点。按年付可节省两个月费用，适合个人、家庭与小型团队按需选择。",
+          "AI_HERO_SUBTITLE": "Flyall 海外加速，按需选套餐",
+          "AI_HERO_INTRO": "Flyall 面向需要稳定海外网络连接的用户，提供基础版、旗舰版和团队版三档订阅。流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，按年付更划算。",
+          "AI_VISUAL_TITLE": "Flyall 套餐随心选",
+          "AI_HIGHLIGHT_1": "月付 15 元起，年付省两月",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_FEATURES_TITLE": "Flyall 订阅核心特点",
+          "AI_FEATURES_INTRO": "从流量、设备数和节点类型三个维度匹配使用需求。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，覆盖个人到小型团队。",
+          "AI_FEATURE_TITLE_2": "按流量定周期",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 或 1000GB，按年付分别只需 150 元、350 元、850 元。",
+          "AI_FEATURE_TITLE_3": "按场景挑节点",
+          "AI_FEATURE_TEXT_3": "基础版解锁基础流媒体，旗舰版全节点原生流媒体，团队版配 VIP 高带宽节点。",
+          "AI_PLANS_TITLE": "Flyall 套餐对比",
+          "AI_PLANS_INTRO": "三档套餐覆盖不同流量与设备需求，年付均比月付节省两个月费用。",
+          "AI_CLIENTS_TITLE": "Flyall 客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，再导入订阅链接即可使用。",
+          "AI_GUIDE_TITLE": "Flyall 订阅配置步骤",
+          "AI_GUIDE_INTRO": "从选套餐到完成配置，三步开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所选设备系统对应的客户端名称与版本要求。",
+          "AI_STEP_TEXT_3": "打开客户端，按文档导入订阅链接，保存后即可连接使用。",
+          "AI_CLOSING_TITLE": "Flyall 加速，选好套餐即启程",
+          "AI_CLOSING_TEXT": "按设备与流量需求选定套餐，导入订阅开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Flyall 套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "支持在账户内升级套餐，升级后按新档位权益生效，剩余周期费用按比例折算，具体以购买页面说明为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能同时在几台设备使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量会导致部分设备无法连接。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付一次性支付全年费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比按月付累计更省。",
+          "AI_FAQ_QUESTION_4": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_4": "当月流量用尽后加速服务会暂停，可等待下个计费周期恢复，或提前升级到更高档位套餐继续使用。",
+          "AI_FAQ_QUESTION_5": "如何判断自己的设备适合哪个客户端？",
+          "AI_FAQ_ANSWER_5": "先看设备系统是 Windows、macOS、iOS 还是 Android，再对照各客户端提供的协议与订阅导入方式，选择文档齐全、更新活跃的那一个即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mingduqimo.cn",
+    "host": "mingduqimo.cn"
+  },
+  "file_hashes": {
+    "index.html": "5421878ea979a35c59c55494bf384497df60b9558f43ed26ebb66a5653d4f746",
+    "sitemap.xml": "4c590e2612305f8e54dbffb57f4e7997779855c6c0c76562942eb14436f4fb9f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "91721695a2799fa0bee851d2a56dda61796023e0ded568bf99e864b4ebf5260b",
+    "robots.txt": "966e5d5de4ad27b6929eaf9a07317873eff289d0d2607091ce0bd69e8372e63a",
+    "16de41ee5b610abf0d09d8015ea6ecd6.txt": "4ed9b41c88cfc48117d716bce00b418b8b31470e0e4cfc0386aeaa3d2a76f408"
+  },
+  "revision": "0098909b5a3ada85fade3ffe1dd2d7e16fb6538dae28c6d49117e4af3a506365"
+}
